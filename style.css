@@ -1,5 +1,4 @@
 
-/* CONFIGURAÇÕES GERAIS */
 * {
     margin: 0;
     padding: 0;
@@ -20,7 +19,6 @@ body {
     overflow-x: hidden;
 }
 
-/* CABEÇALHO */
 header {
     background-color: #ff69b4;
     color: white;
@@ -38,7 +36,6 @@ header p {
     font-size: 1.1rem;
 }
 
-/* BOTÃO MENU */
 #botao-menu {
     display: block;
     margin: 10px auto;
@@ -57,7 +54,6 @@ header p {
     background-color: #ff1493;
 }
 
-/* MENU */
 .menu {
     background-color: #ffe4ef;
     display: flex;
@@ -68,7 +64,6 @@ header p {
     padding: 15px;
 }
 
-/* TODOS OS BOTÕES E LINKS DO MENU */
 .menu a,
 .menu button {
     background-color: #ff69b4;
@@ -90,12 +85,10 @@ header p {
     color: white;
 }
 
-/* ELEMENTOS OCULTOS */
 [hidden] {
     display: none !important;
 }
 
-/* CONTEÚDO PRINCIPAL */
 main {
     flex: 1;
     width: 100%;
@@ -114,7 +107,6 @@ main {
     margin-bottom: 30px;
 }
 
-/* CARDS */
 .container-fotos {
     display: flex;
     flex-wrap: wrap;
@@ -155,7 +147,7 @@ main {
     font-size: 1.5rem;
 }
 
-/* BOTÕES DOS CARDS */
+
 .botao {
     display: inline-block;
     background-color: #ff69b4;
@@ -176,7 +168,7 @@ main {
     background-color: #ff1493;
 }
 
-/* LINKS */
+
 .links {
     display: flex;
     flex-wrap: wrap;
@@ -198,7 +190,7 @@ main {
     margin-bottom: 25px;
 }
 
-/* PASSOS */
+
 .passo {
     background-color: white;
     border-left: 5px solid #ff69b4;
@@ -222,7 +214,6 @@ main {
     line-height: 1.6;
 }
 
-/* SEÇÃO DE PRODUTOS */
 .secao-produtos {
     margin: 35px 0;
     padding: 25px;
@@ -242,7 +233,6 @@ main {
     line-height: 1.6;
 }
 
-/* DÚVIDAS FREQUENTES */
 .secao-perguntas {
     width: 100%;
     max-width: 750px;
@@ -290,7 +280,7 @@ main {
     line-height: 1.6;
 }
 
-/* BOTÃO VOLTAR */
+
 #botao-voltar {
     display: inline-block;
     background-color: #ff69b4;
@@ -307,7 +297,6 @@ main {
     background-color: #ff1493;
 }
 
-/* RODAPÉ */
 footer {
     background-color: #ff69b4;
     color: white;
@@ -317,7 +306,7 @@ footer {
     width: 100%;
 }
 
-/* COMPUTADORES */
+
 @media (min-width: 1001px) {
 
     .container-fotos {
@@ -336,7 +325,7 @@ footer {
     }
 }
 
-/* TABLETS */
+
 @media (min-width: 701px) and (max-width: 1000px) {
 
     main {
@@ -367,7 +356,7 @@ footer {
     }
 }
 
-/* CELULARES */
+
 @media (max-width: 700px) {
 
     header {
@@ -418,7 +407,7 @@ footer {
         max-width: 320px;
     }
 
-    /* MENU NO CELULAR */
+
     .menu {
         flex-direction: row;
         flex-wrap: wrap;
@@ -446,7 +435,7 @@ footer {
         margin: 25px auto;
     }
 
-    /* DÚVIDAS NO CELULAR */
+    
     .secao-perguntas {
         width: 100%;
         max-width: 100%;
@@ -484,7 +473,6 @@ footer {
     }
 }
 
-/* ORGANIZAÇÃO DO RODAPÉ */
 .pagina-maquiagem {
     min-height: 100vh;
     display: flex;
@@ -499,7 +487,6 @@ footer {
     margin-top: auto;
 }
 
-/* EFEITO DOS CARDS */
 .cartao-make.card-ativo {
     transform: translateY(-10px);
     box-shadow: 0 12px 24px rgba(255, 105, 180, 0.4);
@@ -513,10 +500,6 @@ footer {
     filter: brightness(1.1);
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
-
-/* ================================= */
-/* CORREÇÃO DAS DÚVIDAS FREQUENTES */
-/* ================================= */
 
 .secao-perguntas {
     width: 100%;
@@ -560,9 +543,6 @@ footer {
     margin-bottom: 8px;
 }
 
-/* ================================= */
-/* QUIZ DE MAQUIAGEM */
-/* ================================= */
 
 #form-teste {
     width: 100%;
@@ -616,10 +596,6 @@ footer {
     background-color: #ff1493;
 }
 
-/* ================================= */
-/* RESULTADO DO QUIZ */
-/* ================================= */
-
 #resultado-teste {
     width: 100%;
     max-width: 550px;
@@ -662,7 +638,6 @@ footer {
     display: inline-block;
 }
 
-/* AJUSTES FINAIS PARA CELULAR */
 @media (max-width: 700px) {
 
     .secao-perguntas {
@@ -695,8 +670,6 @@ footer {
         padding: 20px 15px;
     }
 }
-
-/* AJUSTE FINAL DAS FOTOS DOS CARDS */
 
 .cartao-make img {
     width: 170px !important;
