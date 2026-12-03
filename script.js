@@ -1,7 +1,7 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    // MENU INTERATIVO
+    
     const botaoMenu = document.getElementById("botao-menu");
     const menu = document.getElementById("menu");
 
@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-    // DÚVIDAS FREQUENTES
+    
     const botaoProdutos = document.getElementById("botao-produtos");
     const secaoProdutos = document.getElementById("secao-produtos");
     const maquiagens = document.getElementById("maquiagens");
@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-    // BOTÃO VOLTAR ÀS MAQUIAGENS
+    
     const botaoVoltar = document.getElementById("botao-voltar");
 
     if (botaoVoltar) {
