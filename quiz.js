@@ -1,21 +1,21 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    // PEGAR OS ELEMENTOS DO QUIZ
+    
     const formulario = document.getElementById("form-teste");
     const resultado = document.getElementById("resultado-teste");
 
-    // VERIFICAR SE ESTÁ NA PÁGINA DO QUIZ
+    
     if (!formulario || !resultado) {
         return;
     }
 
-    // QUANDO CLICAR NO BOTÃO
+    
     formulario.addEventListener("submit", function (evento) {
 
         evento.preventDefault();
 
-        // PEGAR AS RESPOSTAS
+        
         const respostas = new FormData(formulario);
 
         let natural = 0;
@@ -23,7 +23,7 @@ document.addEventListener("DOMContentLoaded", function () {
         let marcante = 0;
         let artistica = 0;
 
-        // CONTAR AS RESPOSTAS
+        
         for (let i = 1; i <= 4; i++) {
 
             let resposta = respostas.get("p" + i);
@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         }
 
-        // DESCOBRIR QUAL ESTILO TEVE MAIS RESPOSTAS
+        
         let nomeMaquiagem = "";
         let imagemMaquiagem = "";
         let descricao = "";
@@ -84,19 +84,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
         }
 
-        // MOSTRAR O NOME DA MAQUIAGEM
+        
         document.getElementById("nome-resultado").textContent = nomeMaquiagem;
 
-        // MOSTRAR A IMAGEM
+        
         document.getElementById("imagem-resultado").src = imagemMaquiagem;
 
-        // MOSTRAR A DESCRIÇÃO
+        
         document.getElementById("descricao-resultado").textContent = descricao;
 
-        // COLOCAR O LINK DA MAQUIAGEM
+        
         document.getElementById("link-resultado").href = pagina;
 
-        // MOSTRAR O RESULTADO NA TELA
+        
         resultado.hidden = false;
 
         resultado.scrollIntoView({
